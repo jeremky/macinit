@@ -1,4 +1,4 @@
-# brewinit
+# macinit
 
 This script installs [Homebrew](https://brew.sh/) along with the CLI and macOS apps listed in dedicated files.
 
@@ -9,8 +9,8 @@ The script also disables the automatic creation of `.DS_Store` files on network 
 1. Download or clone this repository
 
    ```bash
-   git clone https://github.com/jeremky/brewinit.git
-   cd brewinit
+   git clone https://github.com/jeremky/macinit.git
+   cd macinit
    ```
 
 2. In `config`, edit `cli.cfg` (CLI apps) and `apps.cfg` (macOS apps, installed as casks) to suit your needs
@@ -20,7 +20,7 @@ The script also disables the automatic creation of `.DS_Store` files on network 
 3. Run the script
 
    ```bash
-   ./brewinit.sh
+   ./macinit.sh
    ```
 
 > [!IMPORTANT]
