@@ -18,7 +18,7 @@ if [[ $(uname -s) != "Darwin" ]]; then
   exit 1
 fi
 
-disable_store() {
+disable_dsstore() {
   if [[ $(defaults read /Library/Preferences/com.apple.desktopservices DSDontWriteNetworkStores 2>/dev/null) != 1 ]]; then
     sudo defaults write /Library/Preferences/com.apple.desktopservices DSDontWriteNetworkStores -bool true
   fi

@@ -6,13 +6,13 @@ system settings.
 
 ## Features
 
-| Function         | Description                                                  |
-| ---------------- | ------------------------------------------------------------ |
-| `disable_store`  | disables the creation of `.DS_Store` files on network shares |
-| `configure_sshd` | hardens the OpenSSH server                                   |
-| `install_brew`   | installs Homebrew if it is missing                           |
-| `install_cli`    | installs the CLI apps listed in `cli.cfg`                    |
-| `install_cask`   | installs the macOS apps listed in `apps.cfg` (casks)         |
+| Function          | Description                                                  |
+| ----------------- | ------------------------------------------------------------ |
+| `disable_dsstore` | disables the creation of `.DS_Store` files on network shares |
+| `configure_sshd`  | hardens the OpenSSH server                                   |
+| `install_brew`    | installs Homebrew if it is missing                           |
+| `install_cli`     | installs the CLI apps listed in `cli.cfg`                    |
+| `install_cask`    | installs the macOS apps listed in `apps.cfg` (casks)         |
 
 > [!IMPORTANT]
 > `disable_store` and `configure_sshd` call `sudo` and will ask for your password.
