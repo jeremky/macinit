@@ -9,17 +9,12 @@ system settings.
 | Function          | Description                                                  |
 | ----------------- | ------------------------------------------------------------ |
 | `disable_dsstore` | disables the creation of `.DS_Store` files on network shares |
-| `configure_sshd`  | hardens the OpenSSH server                                   |
 | `install_brew`    | installs Homebrew if it is missing                           |
 | `install_cli`     | installs the CLI apps listed in `cli.cfg`                    |
 | `install_cask`    | installs the macOS apps listed in `apps.cfg` (casks)         |
 
 > [!IMPORTANT]
 > `disable_store` and `configure_sshd` call `sudo` and will ask for your password.
->
-> `configure_sshd` writes its config to `/etc/ssh/sshd_config.d/000-sshd.conf`
-> and disables password login: import your ed25519 key before enabling sshd
-> in macOS System Settings.
 >
 > `install_cli` and `install_cask` need `brew` in your `PATH`: keep
 > `install_brew` before them in `config.cfg`.
