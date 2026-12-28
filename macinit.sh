@@ -18,12 +18,6 @@ if [[ $(uname -s) != "Darwin" ]]; then
   exit 1
 fi
 
-disable_dsstore() {
-  if [[ $(defaults read /Library/Preferences/com.apple.desktopservices DSDontWriteNetworkStores 2>/dev/null) != 1 ]]; then
-    sudo defaults write /Library/Preferences/com.apple.desktopservices DSDontWriteNetworkStores -bool true
-  fi
-}
-
 install_brew() {
   if [[ $(uname -m) == "arm64" ]]; then
     BREW_PATH="/opt/homebrew/bin/brew"
